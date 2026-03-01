@@ -1,0 +1,29 @@
+name: bash_data_sub
+description: Bash Data & Cable Subscription - Flutter frontend
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  
+  flutter_secure_storage: ^8.0.0
+  local_auth: ^2.2.0
+  uuid: ^3.0.7
+  firebase_core: ^2.7.0
+  dio: ^5.2.1
+url_launcher: ^6.1.7
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
